@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Modifier votre compte"
+            android:textSize="24sp"
+            android:textColor="#6200EE"
+            android:layout_gravity="center"
+            android:layout_marginBottom="24dp"/>
+
+        <EditText
+            android:id="@+id/nom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="Nom"
+            android:padding="12dp"
+            android:background="@drawable/edit_text_background"/>
+
+        <EditText
+            android:id="@+id/prenom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="Prénom"
+            android:padding="12dp"
+            android:background="@drawable/edit_text_background"/>
+
+        <EditText
+            android:id="@+id/email"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="Email"
+            android:inputType="textEmailAddress"
+            android:padding="12dp"
+            android:background="@drawable/edit_text_background"/>
+
+        <EditText
+            android:id="@+id/username"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="Nom d'utilisateur"
+            android:padding="12dp"
+            android:background="@drawable/edit_text_background"/>
+
+        <EditText
+            android:id="@+id/mot_de_passe"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="Mot de passe"
+            android:inputType="textPassword"
+            android:padding="12dp"
+            android:background="@drawable/edit_text_background"/>
+
+        <EditText
+            android:id="@+id/annee_naissance"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="Année de naissance"
+            android:inputType="number"
+            android:padding="12dp"
+            android:background="@drawable/edit_text_background"/>
+
+        <EditText
+            android:id="@+id/annee_abonnement"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="Année d'abonnement"
+            android:inputType="number"
+            android:padding="12dp"
+            android:background="@drawable/edit_text_background"/>
+
+        <EditText
+            android:id="@+id/specialite"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="Spécialité"
+            android:padding="12dp"
+            android:background="@drawable/edit_text_background"/>
+
+        <EditText
+            android:id="@+id/pays_origine"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="Pays d'origine"
+            android:padding="12dp"
+            android:background="@drawable/edit_text_background"/>
+
+        <Button
+            android:id="@+id/btnModifier"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="24dp"
+            android:text="Modifier"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/button_background"
+            android:paddingHorizontal="32dp"/>
+    </LinearLayout>
+</ScrollView>

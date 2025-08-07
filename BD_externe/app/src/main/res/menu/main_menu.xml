@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/menu_creer_compte"
+        android:title="Créer un compte"
+        app:showAsAction="never"/>
+
+    <item
+        android:id="@+id/menu_modifier_compte"
+        android:title="Modifier compte"
+        app:showAsAction="never"/>
+
+    <item
+        android:id="@+id/menu_voir_abon_pre2020"
+        android:title="Abonnements pré-2020"
+        app:showAsAction="never"/>
+
+    <item
+        android:id="@+id/menu_voir_abon_post2020"
+        android:title="Abonnements post-2020"
+        app:showAsAction="never"/>
+</menu>
